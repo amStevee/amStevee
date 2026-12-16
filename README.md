@@ -18,9 +18,8 @@ Freelance software developer. I help businesses, founders and entrepreneurs buil
 ## Selected work
 
 <!--
-  TO ADD A PROJECT: copy one <td>...</td> block and change the repo name, live URL, title and tagline.
-  - Has a live site: image src = https://api.microlink.io/?url=<URL-ENCODED LIVE LINK>&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=3000
-  - No live site:    image src = https://opengraph.githubassets.com/1/<owner>/<repo>
+  TO ADD A PROJECT: copy one <td>...</td> block, then change the live URL (in 3 places, and URL-encoded
+  inside the image link), the repo name, the title and the tagline.
   TO REMOVE ONE: delete its <td>...</td> block.
 -->
 <table>
@@ -28,7 +27,7 @@ Freelance software developer. I help businesses, founders and entrepreneurs buil
     <!-- 01 · MoneyCircle -->
     <td width="50%" valign="top">
       <a href="https://money-circle-web.vercel.app">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fmoney-circle-web.vercel.app&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=2500" alt="MoneyCircle home page" width="100%" />
+        <img src="https://api.microlink.io/?url=https%3A%2F%2Fmoney-circle-web.vercel.app&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=3000" alt="MoneyCircle home page" width="100%" />
       </a>
       <p>
         <img align="right" src="https://img.shields.io/github/stars/amStevee/MoneyCircle?style=flat-square&logo=github&labelColor=0d1117&color=30363d" alt="stars" />
@@ -37,16 +36,16 @@ Freelance software developer. I help businesses, founders and entrepreneurs buil
         <sub><a href="https://money-circle-web.vercel.app">Live site</a> · <a href="https://github.com/amStevee/MoneyCircle">Source</a></sub>
       </p>
     </td>
-    <!-- 02 · libXp (no live site, so it uses GitHub's auto-generated repo preview) -->
+    <!-- 02 · libXp -->
     <td width="50%" valign="top">
-      <a href="https://github.com/amStevee/library_scraper_api">
-        <img src="https://opengraph.githubassets.com/1/amStevee/library_scraper_api" alt="libXp" width="100%" />
+      <a href="https://libxp.vercel.app">
+        <img src="https://api.microlink.io/?url=https%3A%2F%2Flibxp.vercel.app&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=3000" alt="libXp home page" width="100%" />
       </a>
       <p>
         <img align="right" src="https://img.shields.io/github/stars/amStevee/library_scraper_api?style=flat-square&logo=github&labelColor=0d1117&color=30363d" alt="stars" />
-        <a href="https://github.com/amStevee/library_scraper_api"><b>libXp</b></a><br />
-        <sub>An HTTP API that finds public library resources, downloads them, packages them into a ZIP and streams it back. Born from repetitive manual work during my National Library internship.</sub><br />
-        <sub><a href="https://github.com/amStevee/library_scraper_api">Source</a></sub>
+        <a href="https://libxp.vercel.app"><b>libXp</b></a><br />
+        <sub>Finds public library resources, downloads them, packages them into a ZIP and streams it back. Born from repetitive manual work during my National Library internship.</sub><br />
+        <sub><a href="https://libxp.vercel.app">Live site</a> · <a href="https://github.com/amStevee/library_scraper_api">Source</a></sub>
       </p>
     </td>
   </tr>
