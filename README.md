@@ -21,7 +21,7 @@ Freelance software developer. I help businesses, founders and entrepreneurs buil
 <p align="center">
 <a href="https://money-circle-web.vercel.app"><img src="assets/cards/MoneyCircle.svg" alt="MoneyCircle" width="49%" /></a>
 <a href="https://libxp.vercel.app"><img src="assets/cards/library_scraper_api.svg" alt="libXp" width="49%" /></a>
-<a href="https://buddy-hub-web.onrender.com"><img src="assets/cards/Buddy-Hub-Chat-App.svg" alt="Buddy Hub" width="49%" /></a>
+<a href="https://buddy-hub-web.onrender.com/src/pages/onboarding/index.html"><img src="assets/cards/Buddy-Hub-Chat-App.svg" alt="Buddy Hub" width="49%" /></a>
 </p>
 <!-- PROJECTS:END -->
 
