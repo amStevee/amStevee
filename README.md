@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Steven Anongo 👋
+# Hey, I'm Steven👋
 
 **I turn business problems into software solutions.**
 
