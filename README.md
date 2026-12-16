@@ -1,34 +1,102 @@
-# Hey, I'm Steven 👋
+<div align="center">
 
-### Software Developer
+# Hey, I'm Steven Anongo 👋
 
-I build software that helps businesses work smarter, solve problems and grow.
+**I turn business problems into software solutions.**
 
-[Portfolio](#) · [LinkedIn](https://www.linkedin.com/in/steven-anongo) · [Email](mailto\:stevenanongo2@gmail.com)
+Freelance software developer. I help businesses, founders and entrepreneurs build websites, web apps, APIs and automations that make real work easier.
 
----
-[![GitHubCard](https://githubcard.com/amStevee.svg)](https://githubcard.com/amStevee/card?utm_source=github&utm_medium=readme)
----
----
+</div>
 
-## Selected Projects
+```
+> Try "build me a tool that replaces my notebook and spreadsheets"
+? for shortcuts
+```
 
-<table>   <tr>     <td width="50%" valign="top">       <a href="[https://github.com/amStevee/MoneyCircle](https://github.com/amStevee/MoneyCircle)">         <img src="./assets/moneycircle.png" width="100%" alt="MoneyCircle preview">       </a>       <h3><a href="[https://github.com/amStevee/MoneyCircle](https://github.com/amStevee/MoneyCircle)">MoneyCircle</a></h3>       <p>Group savings, simplified.</p>       <sub>Next.js · TypeScript · PostgreSQL</sub>     </td>     <td width="50%" valign="top">       <a href="[https://github.com/amStevee/library_scraper_api](https://github.com/amStevee/library_scraper_api)">         <img src="./assets/libxp.png" width="100%" alt="LibXp preview">       </a>       <h3><a href="[https://github.com/amStevee/library_scraper_api](https://github.com/amStevee/library_scraper_api)">LibXp</a></h3>       <p>Automating digital resource collection.</p>       <sub>Node.js · Express · Puppeteer</sub>     </td>   </tr>   <tr>     <td width="50%" valign="top">       <a href="[https://github.com/amStevee/Buddy-Hub-Chat-App](https://github.com/amStevee/Buddy-Hub-Chat-App)">         <img src="./assets/buddyhub.png" width="100%" alt="Buddy-Hub preview">       </a>       <h3><a href="[https://github.com/amStevee/Buddy-Hub-Chat-App](https://github.com/amStevee/Buddy-Hub-Chat-App)">Buddy-Hub</a></h3>       <p>A collaborative real-time chat application.</p>       <sub>JavaScript · React</sub>     </td>     <td width="50%" valign="top">       <!-- Add another project here -->     </td>   </tr> </table>
-
----
-
-## What I Do
-
-- Business Websites
-- Web Applications
-- Custom Software
-- API Development & Integrations
-- Workflow Automation
+<p align="center">
+  <a href="mailto:stevenanongo2@gmail.com">stevenanongo2@gmail.com</a> ·
+  <a href="https://hello.cv/steven-anongo">CV</a> ·
+  <a href="https://www.linkedin.com/in/steven-anongo">LinkedIn</a> ·
+  <a href="https://x.com/am_stevenanongo">@am_stevenanongo</a>
+</p>
 
 ---
 
-## Let's Work Together
+## Selected work
 
-Have a project or a problem that needs a software solution?
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/amStevee/MoneyCircle">
+        <img src="https://githubcard.com/amStevee/MoneyCircle.svg" alt="MoneyCircle" />
+      </a>
+      <br />
+      <b>MoneyCircle</b> · Digitising Ajo / Esusu / Adashe group savings: contributions, transparent records and payout schedules.
+      <br />
+      <a href="https://money-circle-web.vercel.app">Live site</a> · <a href="https://github.com/amStevee/MoneyCircle">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/amStevee/library_scraper_api">
+        <img src="https://githubcard.com/amStevee/library_scraper_api.svg" alt="libXp" />
+      </a>
+      <br />
+      <b>libXp</b> · Automates collecting public library resources: finds files, packages them into a ZIP and streams it to the user.
+      <br />
+      <a href="https://github.com/amStevee/library_scraper_api">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/amStevee/Buddy-Hub-Chat-App">
+        <img src="https://githubcard.com/amStevee/Buddy-Hub-Chat-App.svg" alt="Buddy Hub" />
+      </a>
+      <br />
+      <b>Buddy Hub</b> · A team chat app built during the 3MTT programme, coordinated through Git.
+      <br />
+      <a href="https://buddy-hub-chat-app.onrender.com">Live demo</a> · <a href="https://github.com/amStevee/Buddy-Hub-Chat-App">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Your idea here</b>
+      <br /><br />
+      Have a problem that software could solve? I'd love to hear about it.
+      <br /><br />
+      <a href="mailto:stevenanongo2@gmail.com">Let's talk →</a>
+    </td>
+  </tr>
+</table>
 
-[**Get in touch**](mailto\:stevenanongo2@gmail.com)
+---
+
+## What I can help you build
+
+| | |
+|---|---|
+| **Business websites** | Professional sites that communicate your brand and services |
+| **Web applications** | Custom platforms built around your business processes |
+| **APIs & integrations** | Backends that connect the tools your business already uses |
+| **Workflow automation** | Software that removes repetitive manual work |
+| **Custom software** | Purpose-built solutions off-the-shelf tools don't cover |
+
+I pick tools based on the problem, and I'm always learning new ones, AI included, to get the job done well.
+
+---
+
+## Activity
+
+<p align="center">
+  <a href="https://githubcard.com/amStevee/card">
+    <img src="https://githubcard.com/amStevee.svg" alt="Steven Anongo's GitHub activity" width="100%" />
+  </a>
+</p>
+
+---
+
+## Writing
+
+I write about what I'm learning and building on [LinkedIn](https://www.linkedin.com/in/steven-anongo) and dev.to, and share along the way on [X](https://x.com/am_stevenanongo).
+
+<div align="center">
+
+*Good software isn't just about writing code. It's about understanding a problem and building something that makes a difference.*
+
+</div>
