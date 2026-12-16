@@ -10,31 +10,9 @@ I build software that helps businesses work smarter, solve problems and grow.
 
 ## Selected Projects
 
-\<table> \<tr> \<td width="50%"> \<a href="[https://github.com/amStevee/MoneyCircle](https://github.com/amStevee/MoneyCircle)"> \<img src="./assets/moneycircle.png" width="100%" alt="MoneyCircle preview"> \</a>
+## Selected Projects
 
-[**MoneyCircle**](https://github.com/amStevee/MoneyCircle)
-
-Group savings, simplified.
-
-`Next.js` `TypeScript` `PostgreSQL`
-
-\</td> \<td width="50%"> \<a href="[https://github.com/amStevee/library_scraper_api](https://github.com/amStevee/library_scraper_api)"> \<img src="./assets/libxp.png" width="100%" alt="LibXp preview"> \</a>
-
-[**LibXp**](https://github.com/amStevee/library_scraper_api)
-
-Automating digital resource collection.
-
-`Node.js` `Express` `Puppeteer`
-
-\</td> \</tr> \<tr> \<td width="50%"> \<a href="[https://github.com/amStevee/Buddy-Hub-Chat-App](https://github.com/amStevee/Buddy-Hub-Chat-App)"> \<img src="./assets/buddyhub.png" width="100%" alt="Buddy Hub preview"> \</a>
-
-[**Buddy-Hub**](https://github.com/amStevee/Buddy-Hub-Chat-App)
-
-A collaborative real-time chat application.
-
-`JavaScript` `React`
-
-\</td> \<td width="50%"> \*\*More projects coming soon.\*\* \</td> \</tr> \</table>
+<table>   <tr>     <td width="50%" valign="top">       <a href="[https://github.com/amStevee/MoneyCircle](https://github.com/amStevee/MoneyCircle)">         <img src="./assets/moneycircle.png" width="100%" alt="MoneyCircle preview">       </a>       <h3><a href="[https://github.com/amStevee/MoneyCircle](https://github.com/amStevee/MoneyCircle)">MoneyCircle</a></h3>       <p>Group savings, simplified.</p>       <sub>Next.js · TypeScript · PostgreSQL</sub>     </td>     <td width="50%" valign="top">       <a href="[https://github.com/amStevee/library_scraper_api](https://github.com/amStevee/library_scraper_api)">         <img src="./assets/libxp.png" width="100%" alt="LibXp preview">       </a>       <h3><a href="[https://github.com/amStevee/library_scraper_api](https://github.com/amStevee/library_scraper_api)">LibXp</a></h3>       <p>Automating digital resource collection.</p>       <sub>Node.js · Express · Puppeteer</sub>     </td>   </tr>   <tr>     <td width="50%" valign="top">       <a href="[https://github.com/amStevee/Buddy-Hub-Chat-App](https://github.com/amStevee/Buddy-Hub-Chat-App)">         <img src="./assets/buddyhub.png" width="100%" alt="Buddy-Hub preview">       </a>       <h3><a href="[https://github.com/amStevee/Buddy-Hub-Chat-App](https://github.com/amStevee/Buddy-Hub-Chat-App)">Buddy-Hub</a></h3>       <p>A collaborative real-time chat application.</p>       <sub>JavaScript · React</sub>     </td>     <td width="50%" valign="top">       <!-- Add another project here -->     </td>   </tr> </table>
 
 ---
 
