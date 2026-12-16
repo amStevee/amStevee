@@ -7,6 +7,9 @@ I build software that helps businesses work smarter, solve problems and grow.
 [Portfolio](#) · [LinkedIn](https://www.linkedin.com/in/steven-anongo) · [Email](mailto\:stevenanongo2@gmail.com)
 
 ---
+[![GitHubCard](https://githubcard.com/amStevee.svg)](https://githubcard.com/amStevee/card?utm_source=github&utm_medium=readme)
+---
+---
 
 ## Selected Projects
 
@@ -21,8 +24,6 @@ I build software that helps businesses work smarter, solve problems and grow.
 - Custom Software
 - API Development & Integrations
 - Workflow Automation
-  
-[![GitHubCard](https://githubcard.com/amStevee.svg)](https://githubcard.com/amStevee/card?utm_source=github&utm_medium=readme)
 
 ---
 
