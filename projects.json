@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "amStevee/MoneyCircle",
+    "title": "MoneyCircle",
+    "tagline": "Group savings without the notebooks",
+    "url": "https://money-circle-web.vercel.app"
+  },
+  {
+    "repo": "amStevee/library_scraper_api",
+    "title": "libXp",
+    "tagline": "Library resources, harvested into a ZIP",
+    "url": "https://libxp.vercel.app"
+  },
+  {
+    "repo": "amStevee/Buddy-Hub-Chat-App",
+    "title": "Buddy Hub",
+    "tagline": "A team chat app built during 3MTT",
+    "url": "https://buddy-hub-web.onrender.com"
+  }
+]

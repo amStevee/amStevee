@@ -17,58 +17,13 @@ Freelance software developer. I help businesses, founders and entrepreneurs buil
 
 ## Selected work
 
-<!--
-  TO ADD A PROJECT: copy one <td>...</td> block, then change the live URL (in 3 places, and URL-encoded
-  inside the image link), the repo name, the title and the tagline.
-  TO REMOVE ONE: delete its <td>...</td> block.
--->
-<table>
-  <tr>
-    <!-- 01 · MoneyCircle -->
-    <td width="50%" valign="top">
-      <a href="https://money-circle-web.vercel.app">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fmoney-circle-web.vercel.app&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=3000" alt="MoneyCircle home page" width="100%" />
-      </a>
-      <p>
-        <img align="right" src="https://img.shields.io/github/stars/amStevee/MoneyCircle?style=flat-square&logo=github&labelColor=0d1117&color=30363d" alt="stars" />
-        <a href="https://money-circle-web.vercel.app"><b>MoneyCircle</b></a><br />
-        <sub>Group savings (Ajo / Esusu / Adashe) without the notebooks: contributions, transparent records and payout schedules in one place.</sub><br />
-        <sub><a href="https://money-circle-web.vercel.app">Live site</a> · <a href="https://github.com/amStevee/MoneyCircle">Source</a></sub>
-      </p>
-    </td>
-    <!-- 02 · libXp -->
-    <td width="50%" valign="top">
-      <a href="https://libxp.vercel.app">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Flibxp.vercel.app&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=3000" alt="libXp home page" width="100%" />
-      </a>
-      <p>
-        <img align="right" src="https://img.shields.io/github/stars/amStevee/library_scraper_api?style=flat-square&logo=github&labelColor=0d1117&color=30363d" alt="stars" />
-        <a href="https://libxp.vercel.app"><b>libXp</b></a><br />
-        <sub>Finds public library resources, downloads them, packages them into a ZIP and streams it back. Born from repetitive manual work during my National Library internship.</sub><br />
-        <sub><a href="https://libxp.vercel.app">Live site</a> · <a href="https://github.com/amStevee/library_scraper_api">Source</a></sub>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <!-- 03 · Buddy Hub -->
-    <td width="50%" valign="top">
-      <a href="https://buddy-hub-web.onrender.com">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fbuddy-hub-web.onrender.com&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=8000" alt="Buddy Hub home page" width="100%" />
-      </a>
-      <p>
-        <img align="right" src="https://img.shields.io/github/stars/amStevee/Buddy-Hub-Chat-App?style=flat-square&logo=github&labelColor=0d1117&color=30363d" alt="stars" />
-        <a href="https://buddy-hub-web.onrender.com"><b>Buddy Hub</b></a><br />
-        <sub>A team chat app built during the 3MTT programme, with development coordinated through Git.</sub><br />
-        <sub><a href="https://buddy-hub-web.onrender.com">Live demo</a> · <a href="https://github.com/amStevee/Buddy-Hub-Chat-App">Source</a></sub>
-      </p>
-    </td>
-    <td width="50%" valign="middle" align="center">
-      <b>Your idea here</b><br /><br />
-      <sub>Have a problem that software could solve?<br />I'd love to hear about it.</sub><br /><br />
-      <a href="mailto:stevenanongo2@gmail.com"><b>Let's talk →</b></a>
-    </td>
-  </tr>
-</table>
+<!-- PROJECTS:START -->
+<p align="center">
+<a href="https://money-circle-web.vercel.app"><img src="assets/cards/MoneyCircle.svg" alt="MoneyCircle" width="49%" /></a>
+<a href="https://libxp.vercel.app"><img src="assets/cards/library_scraper_api.svg" alt="libXp" width="49%" /></a>
+<a href="https://buddy-hub-web.onrender.com"><img src="assets/cards/Buddy-Hub-Chat-App.svg" alt="Buddy Hub" width="49%" /></a>
+</p>
+<!-- PROJECTS:END -->
 
 ---
 
