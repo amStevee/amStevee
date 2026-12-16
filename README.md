@@ -52,8 +52,8 @@ Freelance software developer. I help businesses, founders and entrepreneurs buil
   <tr>
     <!-- 03 · Buddy Hub -->
     <td width="50%" valign="top">
-      <a href="[https://buddy-hub-chat-app.onrender.com](https://buddy-hub-web.onrender.com/)](https://buddy-hub-web.onrender.com/src/pages/onboarding/index.html)">
-        <img src="https://api.microlink.io/?url=https%3A%2F%2Fbuddy-hub-web.onrender.com/src/pages/onboarding/index.html&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=8000" alt="Buddy Hub home page" width="100%" />
+      <a href="https://buddy-hub-web.onrender.com">
+        <img src="https://api.microlink.io/?url=https%3A%2F%2Fbuddy-hub-web.onrender.com&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=720&colorScheme=dark&waitForTimeout=8000" alt="Buddy Hub home page" width="100%" />
       </a>
       <p>
         <img align="right" src="https://img.shields.io/github/stars/amStevee/Buddy-Hub-Chat-App?style=flat-square&logo=github&labelColor=0d1117&color=30363d" alt="stars" />
